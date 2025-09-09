@@ -18,6 +18,7 @@ while(user_guess != ran_num):
         print("Number is too low!")
     
     user_guess = int(input("Try again: "))
+    
 else:
     print("Thats right!") 
 
